@@ -1,6 +1,6 @@
 #  Simulação de Içamento de Cargas
 
-Equipe Otavio .e, Jin, Tiago, Leo e Gustavo .c
+Equipe Otavio E., Otávio F., Tiago, Leo e Gustavo C.
 
 LINK -> wdescuderia.vercel.app
 
