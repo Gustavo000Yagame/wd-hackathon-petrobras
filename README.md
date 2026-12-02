@@ -8,6 +8,7 @@ LINK -> wdescuderia.vercel.app
 Interactive simulation system for the crane-based cargo lifting process, supporting **Containers** (4 corner lifting points) and **Big Bags** (1 central hook).
 
 Developed with React + TypeScript + Tailwind CSS + shadcn/ui.
+
 ---
 
 ## 📋 Como Usar a Simulação
