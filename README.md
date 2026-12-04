@@ -11,12 +11,12 @@ Developed with React + TypeScript + Tailwind CSS + shadcn/ui.
 
 ---
 
-## 📋 Como Usar a Simulação
+## 📋 How to Use the Simulation
 
-### Passo a Passo
+### Step-by-Step
 
-1. **Iniciar** —> Clique no botão `Iniciar` para ativar a simulação.
-2. **Escanear Carga** —> Clique em `Escanear Carga` para identificar o tipo (Container ou Big Bag). O resultado é aleatório.
+1. **Iniciation** —> Click on `Start` button to activate de simulation.
+2. **Scan Cargo** —> Click on `Scan Cargo` to identify the type (Container or Big Bag). The result is random.
 3. **Posicionar o Guindaste** —> Use as setas direcionais para mover a base até a zona central (destacada no canvas). Pressione o botão central (mira) para confirmar.
 4. **Avançar Etapas** —> Clique em `Avançar` para progredir pelas etapas da operação:
    - **Posicionamento** → Centralizar a base sobre a carga
