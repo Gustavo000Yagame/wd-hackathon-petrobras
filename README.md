@@ -17,7 +17,7 @@ Developed with React + TypeScript + Tailwind CSS + shadcn/ui.
 
 1. **Iniciation** —> Click on `Start` button to activate de simulation.
 2. **Scan Cargo** —> Click on `Scan Cargo` to identify the type (Container or Big Bag). The result is random.
-3. **Posicionar o Guindaste** —> Use as setas direcionais para mover a base até a zona central (destacada no canvas). Pressione o botão central (mira) para confirmar.
+3. **Positionating the Crane** —> Use the keyboard arrows to move the base until the central zone (highlighted on the canvas). Press the central button (aim) to confirm.
 4. **Avançar Etapas** —> Clique em `Avançar` para progredir pelas etapas da operação:
    - **Posicionamento** → Centralizar a base sobre a carga
    - **Descida e Guia** → Base desce e módulos se alinham
@@ -27,7 +27,7 @@ Developed with React + TypeScript + Tailwind CSS + shadcn/ui.
    - **Içamento Seguro** → Carga é levantada (animação no canvas)
    - **Destino** → Carga chega ao destino
 5. **Liberar** —> Na etapa final, clique em `Liberar` para soltar a carga.
-6. **Reiniciar** —> Clique em `Reiniciar` a qualquer momento para recomeçar do zero.
+6. **Reset** —> Click the button `Reset` anytime to restart from beginning.
 
 ### Regras de Segurança
 
